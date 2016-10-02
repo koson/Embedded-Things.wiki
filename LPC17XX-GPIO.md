@@ -265,3 +265,9 @@ FIOSET ใช้เพื่อกำหนดให้ PIN เป็นลอ�
 
 
 ##GPIO Interrupt
+
+
+
+## References
+* http://anhnvnguyen.blogspot.com/2010/04/lpc17xx-gpio-basic_05.html
+* https://sites.google.com/site/johnkneenmicrocontrollers/input_output/io_1768
